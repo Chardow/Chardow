@@ -21,11 +21,18 @@ Every table has a QR code. Guests scan it with their phone camera, with **no app
 - **For waiters:** the tables that need attention come first.
 - **For the owner:** menu, tables and the day's revenue in one place.
 
+## What's new in version 0.10
+- **Lunch menu:** part of the menu can appear only on chosen days and hours, and a dish that sells out leaves the guests' menu by itself.
+- **"Did you get everything?"** After serving, guests answer with one tap. If something is missing, the waiter knows right away.
+- **Events:** several tables can share one bill for a banquet or a birthday.
+- **Drinks first:** the waiter sees when the bar is ready, even if the kitchen is still cooking.
+- **A clearer picture for the owner:** how busy the tables are and how long serving takes.
+
 ## The real screens
 
-| The guest orders | The guest follows the order |
+| The guest orders | The guest confirms everything arrived |
 |:---:|:---:|
-| <img src="images/02-guest-order.png" width="240" alt="Menu and shared order on a guest's phone"> | <img src="images/03-guest-status.png" width="240" alt="Order status on a guest's phone"> |
+| <img src="images/02-guest-order.png" width="240" alt="Menu and shared order on a guest's phone"> | <img src="images/03-guest-confirm.png" width="240" alt="The question Did you get everything? on a guest's phone"> |
 
 | The kitchen | The waiter |
 |:---:|:---:|
@@ -42,9 +49,10 @@ Every table has a QR code. Guests scan it with their phone camera, with **no app
 Next.js, React, TypeScript, Tailwind CSS, Prisma.
 
 ## Status
-**Working MVP**, tested with sample data. Next: a legal review and a pilot in one venue.
+**Working MVP (version 0.10)**, tested with sample data. Next: a legal review and a pilot in one venue.
 
-An interactive demo exists, and I present it in person.
+## Demo
+An interactive demo shows the guest, kitchen, waiter and owner side by side during one evening. It is not available online: I present it in person. To see it, write to me on [LinkedIn](https://www.linkedin.com/in/minko-vasilev-97b53a138).
 
 ## My role
 Idea, product decisions, market and regulatory research, testing and acceptance: me. Development was done with a team of AI agents (Claude Code) under my direction.
